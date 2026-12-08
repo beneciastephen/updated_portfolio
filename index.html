@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Benecia Stephen Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ACCESSIBILITY FIX: Skip navigation -->
+
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+    <!-- Navigation -->
+
+    <nav aria-label="Main navigation">
+        <div class="navbar">
+
+            <a href="index.html" class="logo">
+                Benecia Stephen
+            </a>
+
+            <!-- ACCESSIBILITY FIX: Accessible mobile menu -->
+
+            <button type="button"
+                    class="hamburger"
+                    aria-label="Toggle navigation menu"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+
+                <span class="bar" aria-hidden="true"></span>
+                <span class="bar" aria-hidden="true"></span>
+                <span class="bar" aria-hidden="true"></span>
+
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+
+                <li>
+                    <a href="index.html" aria-current="page">HOME</a>
+                </li>
+
+                <li>
+                    <a href="about.html">ABOUT ME</a>
+                </li>
+
+                <li>
+                    <a href="projects.html">PROJECTS</a>
+                </li>
+
+                <li>
+                    <a href="img/Benecia_Stephen_Resume.pdf">RESUME</a>
+                </li>
+
+            </ul>
+
+        </div>
+    </nav>
+
+    <!-- ACCESSIBILITY FIX: Main content landmark -->
+
+    <main id="main-content" tabindex="-1">
+
+        <!-- Introduction -->
+
+        <header class="hero">
+
+            <img src="img/Benecia.png"
+                 alt="Headshot of Benecia Stephen"
+                 class="headshot">
+
+            <div class="intro-title">
+
+                <p>Hi, I'm</p>
+
+                <!-- ACCESSIBILITY FIX: Logical heading hierarchy -->
+
+                <h1 class="hero-name">
+                    <span>Benecia</span>
+                    <span>Stephen</span>
+                </h1>
+
+                <p class="hero-subtitle">
+                    DIGITAL MEDIA &amp; INFORMATION TECHNOLOGY STUDENT
+                </p>
+
+                <p>University of Central Florida</p>
+
+                <!-- ACCESSIBILITY FIX: Descriptive alternative text -->
+
+                <div class="social-icons">
+
+                    <a href="mailto:beneciastephen@gmail.com">
+                        <img src="img/email.png"
+                             alt="Send me an email"
+                             width="40">
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/benecia-stephen-3aaa812a2">
+                        <img src="img/linkedin.png"
+                             alt="Visit my LinkedIn profile"
+                             width="40">
+                    </a>
+
+                    <a href="https://github.com/beneciastephen">
+                        <img src="img/3.png"
+                             alt="Visit my GitHub profile"
+                             width="40">
+                    </a>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- Experience Section -->
+
+        <section aria-labelledby="experience-heading">
+
+            <h2 class="subtitle" id="experience-heading">
+                Experience
+            </h2>
+
+            <div class="experience-group">
+
+                <!-- ACCESSIBILITY FIX: Keyboard-accessible dropdown -->
+
+                <details class="dropdown">
+
+                    <summary>
+
+                        <span class="label-container">
+
+                            <img src="img/limbitless.png"
+                                 alt=""
+                                 height="100">
+
+                            <span class="label-group">
+
+                                <span class="experience-title">
+                                    Limbitless Solutions: Summer 2026 Assistant Scholar
+                                </span>
+
+                                <span class="experience-date">
+                                    May 2026 - Present
+                                </span>
+
+                            </span>
+
+                        </span>
+
+                        <span class="dropdown-indicator"
+                              aria-hidden="true"></span>
+
+                    </summary>
+
+                    <div class="content">
+
+                        <ul>
+
+                            <li>
+                                Designed and developed portfolio websites and digital experiences using UX/UI principles to create engaging, user-centered designs.
+                            </li>
+
+                            <li>
+                                Created wireframes, mockups, and responsive web layouts while maintaining visual consistency and accessibility standards.
+                            </li>
+
+                            <li>
+                                Collaborated with team members to refine website functionality, conduct usability testing, and implement design improvements based on user feedback.
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </details>
+
+                <details class="dropdown">
+
+                    <summary>
+
+                        <span class="label-container">
+
+                            <img src="img/bevanis.png"
+                                 alt=""
+                                 height="100">
+
+                            <span class="label-group">
+
+                                <span class="experience-title">
+                                    Studio Bevanis: Freelance Designer
+                                </span>
+
+                                <span class="experience-date">
+                                    January 2024 - Present
+                                </span>
+
+                            </span>
+
+                        </span>
+
+                        <span class="dropdown-indicator"
+                              aria-hidden="true"></span>
+
+                    </summary>
+
+                    <div class="content">
+
+                        <ul>
+
+                            <li>
+                                My design brand used for various personal projects and client work.
+                            </li>
+
+                            <li>
+                                Graphic design projects like flyers and video editing for clients using Canva and CapCut.
+                            </li>
+
+                            <li>
+                                Created graphic poster and invitation template designs to sell on Etsy.
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </details>
+
+            </div>
+
+        </section>
+
+        <!-- Skills Section -->
+
+        <section class="skills" aria-labelledby="skills-heading">
+
+            <h2 class="subtitle" id="skills-heading">
+                Skills
+            </h2>
+
+            <div class="skills-container">
+
+                <div class="skills-item">
+
+                    <h3>Core Skills</h3>
+
+                    <p>UX/UI Design</p>
+                    <p>User Research</p>
+                    <p>Wireframing</p>
+                    <p>Prototyping</p>
+                    <p>Responsive Web Design</p>
+
+                </div>
+
+                <div class="skills-item">
+
+                    <h3>Design Tools</h3>
+
+                    <img src="img/fig.png"
+                         alt="Figma"
+                         width="60">
+
+                    <img src="img/github.png"
+                         alt="GitHub"
+                         width="60">
+
+                    <img src="img/vsc.png"
+                         alt="Visual Studio Code"
+                         width="60">
+
+                    <img src="img/canva.png"
+                         alt="Canva"
+                         width="60">
+
+                </div>
+
+                <div class="skills-item">
+
+                    <h3>Development</h3>
+
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>JavaScript</p>
+                    <p>Bash</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-description">
+
+                <h2 class="footer-heading">
+                    Let's Connect!
+                </h2>
+
+                <p>
+                    Currently seeking post-grad positions in entry-level UX/UI Design and Product Design.
+                </p>
+
+                <p>Hope to hear from you soon!</p>
+
+                <div class="footer-icons">
+
+                    <a href="mailto:beneciastephen@gmail.com">
+                        <img src="img/email.png"
+                             alt="Send me an email"
+                             width="30">
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/benecia-stephen-3aaa812a2">
+                        <img src="img/linkedin.png"
+                             alt="Visit my LinkedIn profile"
+                             width="30">
+                    </a>
+
+                    <a href="https://github.com/beneciastephen">
+                        <img src="img/3.png"
+                             alt="Visit my GitHub profile"
+                             width="30">
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- ACCESSIBILITY FIX: Individually focusable footer links -->
+
+            <div class="footer-nav">
+
+                <div class="contact-item">
+
+                    <h3>Explore</h3>
+
+                    <a href="index.html">Home</a>
+
+                    <a href="about.html">About Me</a>
+
+                    <a href="projects.html">Projects</a>
+
+                </div>
+
+                <div class="contact-item">
+
+                    <h3>Contact</h3>
+
+                    <a href="mailto:beneciastephen@gmail.com">
+                        Email
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/benecia-stephen-3aaa812a2">
+                        LinkedIn
+                    </a>
+
+                    <a href="img/Benecia_Stephen_Resume.pdf">
+                        Resume
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <a href="index.html" class="footer-logo">
+            Benecia Stephen
+        </a>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
